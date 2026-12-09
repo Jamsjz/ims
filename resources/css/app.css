@@ -1,0 +1,246 @@
+@import 'tailwindcss';
+
+@source '../js';
+@source not '../../src';
+@source not '../../storage';
+@source not '../../target';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+    --bg: #f3efec;
+    --shell: #fbf8f6;
+    --sidebar: #f6efec;
+    --panel: #ffffff;
+    --panel-2: #fdfbf9;
+    --line: #eadfd9;
+    --line-2: #d9c8c0;
+    --ink: #1d1517;
+    --muted: #6f5f63;
+    --faint: #77616b;
+    --accent: #8c1230;
+    --accent-hover: #a3163a;
+    --accent-soft: #f7e3e8;
+    --warn: #b45309;
+    --warn-bg: #fdf3e3;
+    --danger: #cf222e;
+    --danger-bg: #fdecec;
+    --ok: #1a7f4b;
+    --ok-bg: #e7f6ee;
+    --input: #ffffff;
+    --row-hover: #f6f8fb;
+    color-scheme: light;
+}
+
+.dark {
+    --bg: #120d0f;
+    --shell: #171114;
+    --sidebar: #1d1417;
+    --panel: #20181b;
+    --panel-2: #261e22;
+    --line: #34262b;
+    --line-2: #4a363e;
+    --ink: #f3e9eb;
+    --muted: #b8a3aa;
+    --faint: #9b858d;
+    --accent: #e5486a;
+    --accent-hover: #f06282;
+    --accent-soft: #33161f;
+    --warn: #e5a44d;
+    --warn-bg: #2c2110;
+    --danger: #f26d6d;
+    --danger-bg: #31181b;
+    --ok: #4cc27f;
+    --ok-bg: #122b1e;
+    --input: #1c2129;
+    --row-hover: #1e242e;
+    color-scheme: dark;
+}
+
+@theme inline {
+    --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, monospace;
+    --color-bg: var(--bg);
+    --color-shell: var(--shell);
+    --color-sidebar: var(--sidebar);
+    --color-panel: var(--panel);
+    --color-panel2: var(--panel-2);
+    --color-line: var(--line);
+    --color-line2: var(--line-2);
+    --color-ink: var(--ink);
+    --color-muted: var(--muted);
+    --color-faint: var(--faint);
+    --color-accent: var(--accent);
+    --color-accent2: var(--accent-hover);
+    --color-accentsoft: var(--accent-soft);
+    --color-warn: var(--warn);
+    --color-warnbg: var(--warn-bg);
+    --color-danger: var(--danger);
+    --color-dangerbg: var(--danger-bg);
+    --color-ok: var(--ok);
+    --color-okbg: var(--ok-bg);
+    --color-input: var(--input);
+    --color-rowhover: var(--row-hover);
+}
+
+html {
+    background: var(--bg);
+}
+
+body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+::selection {
+    background: var(--accent);
+    color: #fff;
+}
+
+input,
+select,
+textarea {
+    caret-color: var(--accent);
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+}
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: none;
+}
+
+@keyframes row-in {
+    from {
+        opacity: 0;
+        transform: translateY(3px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.row-in {
+    animation: row-in 150ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes pop-in {
+    from {
+        opacity: 0;
+        transform: scale(0.97) translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+.pop-in {
+    animation: pop-in 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes slide-in-left {
+    from {
+        opacity: 0;
+        transform: translateX(-18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.slide-in-left {
+    animation: slide-in-left 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes page-enter {
+    from {
+        opacity: 0;
+        transform: scale(0.94);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html:not(.vt-supported) .page-enter {
+        transform-origin: var(--vt-origin-x, 0px) var(--vt-origin-y, 0px);
+        animation: page-enter 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    ::view-transition-old(root) {
+        animation: vt-out 200ms cubic-bezier(0.4, 0, 1, 1) both;
+    }
+
+    ::view-transition-new(root) {
+        animation: vt-expand 380ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+}
+
+@keyframes vt-out {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.99);
+    }
+}
+
+@keyframes vt-expand {
+    from {
+        clip-path: inset(var(--vt-y1, 42%) var(--vt-x2, 78%) var(--vt-y2, 42%) var(--vt-x1, 0%));
+        opacity: 0.4;
+    }
+    to {
+        clip-path: inset(0 0 0 0);
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+#bill-print-root {
+    display: none;
+}
+
+@media print {
+    html.bill-printing body *:not(#bill-print-root):not(#bill-print-root *) {
+        visibility: hidden;
+    }
+
+    html.bill-printing #bill-print-root {
+        display: block;
+        position: absolute;
+        left: 0;
+        top: 0;
+        visibility: visible;
+    }
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    body {
+        background: #fff !important;
+    }
+    :root,
+    .dark {
+        --bg: #ffffff;
+        --panel: #ffffff;
+    }
+}

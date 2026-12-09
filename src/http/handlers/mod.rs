@@ -1,0 +1,10 @@
+pub mod auth;
+pub mod categories;
+pub mod dashboard;
+pub mod finance;
+pub mod pos;
+pub mod products;
+pub mod sales;
+pub mod settings;
+pub mod tax_schemas;
+pub mod welcome;

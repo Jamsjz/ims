@@ -1,0 +1,244 @@
+{
+    "schemaVersion": 2,
+    "generatedAt": "2026-12-09T00:00:00Z",
+    "title": "Design System: IMS Store",
+    "extensions": {
+        "colorMeta": {
+            "accent": {
+                "role": "primary",
+                "displayName": "Ledger Blue",
+                "canonical": "#2570b1",
+                "tonalRamp": ["#0d2c46", "#144a75", "#1d639e", "#2570b1", "#4a90c9", "#77aed8", "#a9cde9", "#dcecf7"]
+            },
+            "accent-deep": {
+                "role": "primary",
+                "displayName": "Ledger Blue Deep",
+                "canonical": "#1d639e",
+                "tonalRamp": ["#0b2539", "#123c5c", "#1d639e", "#2a7ab8", "#5899cd", "#84b5dc", "#b2d2ec", "#e2eff9"]
+            },
+            "accent-soft": {
+                "role": "primary",
+                "displayName": "Ledger Blue Soft",
+                "canonical": "#e8f1fa",
+                "tonalRamp": ["#9dbfdd", "#bcd6ef", "#d6e7f7", "#e8f1fa", "#eff5fc", "#f5f9fd", "#f9fcfe", "#ffffff"]
+            },
+            "accent-dark": {
+                "role": "primary",
+                "displayName": "Ledger Blue (dark)",
+                "canonical": "#4f9bd8",
+                "tonalRamp": ["#12314d", "#1f5484", "#357ab5", "#4f9bd8", "#74b1e3", "#9cc8ec", "#c3def4", "#e6f1fa"]
+            },
+            "bg": {
+                "role": "neutral",
+                "displayName": "Shop Floor",
+                "canonical": "#eceef1",
+                "tonalRamp": ["#15181d", "#333a44", "#565f6c", "#7d8794", "#a7b0bc", "#c9d0d9", "#dde1e7", "#f4f6f8"]
+            },
+            "shell": {
+                "role": "neutral",
+                "displayName": "Shell",
+                "canonical": "#f7f8fa",
+                "tonalRamp": ["#1a1e24", "#3a414c", "#5f6875", "#878f9c", "#adb5c0", "#ccd1d9", "#e4e8ed", "#f8fafb"]
+            },
+            "panel": {
+                "role": "neutral",
+                "displayName": "Panel White",
+                "canonical": "#ffffff",
+                "tonalRamp": ["#23272e", "#3d434d", "#606774", "#888f9b", "#b2b8c2", "#d4d9e1", "#ecf0f4", "#ffffff"]
+            },
+            "line": {
+                "role": "neutral",
+                "displayName": "Hairline",
+                "canonical": "#e3e6ec",
+                "tonalRamp": ["#3d434d", "#5b636f", "#7e8692", "#a3aab6", "#c3c9d4", "#d8dde5", "#e9edf2", "#f8fafc"]
+            },
+            "ink": {
+                "role": "neutral",
+                "displayName": "Ink",
+                "canonical": "#15181d",
+                "tonalRamp": ["#0a0c0f", "#15181d", "#272c34", "#3d434d", "#565f6c", "#767f8c", "#98a1ad", "#bcc3cd"]
+            },
+            "muted": {
+                "role": "neutral",
+                "displayName": "Muted Slate",
+                "canonical": "#5d6878",
+                "tonalRamp": ["#1c2129", "#2e3541", "#454e5e", "#5d6878", "#7b8696", "#9aa4b2", "#bcc2cc", "#dde1e7"]
+            },
+            "faint": {
+                "role": "neutral",
+                "displayName": "Faint Slate",
+                "canonical": "#667085",
+                "tonalRamp": ["#232830", "#363e4a", "#4e5766", "#667085", "#858fa0", "#a5adba", "#c5cbd4", "#e2e6ec"]
+            },
+            "warn": {
+                "role": "semantic",
+                "displayName": "Warn Amber",
+                "canonical": "#b45309",
+                "tonalRamp": ["#3d1e02", "#6b3403", "#92500a", "#b45309", "#cd761f", "#e09c54", "#efc08a", "#f9e8d2"]
+            },
+            "danger": {
+                "role": "semantic",
+                "displayName": "Danger Rose",
+                "canonical": "#cf222e",
+                "tonalRamp": ["#3d0a0e", "#6b1119", "#991826", "#cf222e", "#e04a55", "#ee7d86", "#f6b3b8", "#fdecec"]
+            },
+            "ok": {
+                "role": "semantic",
+                "displayName": "OK Green",
+                "canonical": "#1a7f4b",
+                "tonalRamp": ["#06301b", "#0c5530", "#146b40", "#1a7f4b", "#379d66", "#61ba8a", "#92d3af", "#d9f2e4"]
+            }
+        },
+        "typographyMeta": {
+            "headline": { "displayName": "Headline", "purpose": "Page titles only." },
+            "title": { "displayName": "Title", "purpose": "Panel headings, sidebar wordmark, stat strip titles." },
+            "body": { "displayName": "Body", "purpose": "Table cells, form values, nav labels. 16px on POS inputs." },
+            "label": { "displayName": "Label", "purpose": "Uppercase table headers and sidebar section names." },
+            "mono": {
+                "displayName": "Mono (measured)",
+                "purpose": "Numbers, prices, stock, invoice numbers, IDs. Never prose."
+            }
+        },
+        "shadows": [
+            {
+                "name": "shell-lift",
+                "value": "0 20px 50px -20px rgba(16,24,40,0.25)",
+                "purpose": "Ambient lift of the app shell against the shop-floor ground."
+            },
+            {
+                "name": "control-nap",
+                "value": "0 1px 2px rgba(16,24,40,0.04)",
+                "purpose": "Resting shadow on inputs, ghost buttons, chips, panels."
+            },
+            {
+                "name": "floating-bar",
+                "value": "0 12px 32px -12px rgba(16,24,40,0.35)",
+                "purpose": "The selection bulk-action pill floating over the table."
+            }
+        ],
+        "motion": [
+            {
+                "name": "pop-in",
+                "value": "180ms cubic-bezier(0.16,1,0.3,1) scale 0.97→1 + fade",
+                "purpose": "The sole authored entrance (bulk bar). Everything else is static; prefers-reduced-motion neutralizes all of it."
+            },
+            {
+                "name": "press",
+                "value": "transform scale(0.98) on :active",
+                "purpose": "Tactile feedback on buttons and tiles."
+            }
+        ],
+        "breakpoints": [
+            { "name": "sm", "value": "640px" },
+            { "name": "md", "value": "768px" },
+            { "name": "lg", "value": "1024px" },
+            { "name": "xl", "value": "1280px" }
+        ]
+    },
+    "components": [
+        {
+            "name": "Primary Button",
+            "kind": "button",
+            "refersTo": "button-primary",
+            "description": "The one loud action per screen (Add Product, Complete sale).",
+            "html": "<button class=\"ds-btn-primary\">+ Add Product</button>",
+            "css": ".ds-btn-primary { background: #2570b1; color: #fff; font: 500 14px Geist, system-ui, sans-serif; padding: 8px 16px; border: 0; border-radius: 8px; box-shadow: 0 1px 2px rgba(16,24,40,.12); cursor: pointer; transition: background .15s, transform .15s; } .ds-btn-primary:hover { background: #1d639e; } .ds-btn-primary:active { transform: scale(.98); } .ds-btn-primary:disabled { background: #d3d9e1; color: #5d6878; box-shadow: none; cursor: not-allowed; }"
+        },
+        {
+            "name": "Ghost Button",
+            "kind": "button",
+            "refersTo": "button-ghost",
+            "description": "Secondary actions: Export, filters, pagination.",
+            "html": "<button class=\"ds-btn-ghost\">Export</button>",
+            "css": ".ds-btn-ghost { background: #fff; color: #15181d; font: 500 14px Geist, system-ui, sans-serif; padding: 8px 12px; border: 1px solid #d3d9e1; border-radius: 8px; box-shadow: 0 1px 2px rgba(16,24,40,.04); cursor: pointer; transition: background .15s, transform .15s; } .ds-btn-ghost:hover { background: #f6f8fb; } .ds-btn-ghost:active { transform: scale(.98); }"
+        },
+        {
+            "name": "Text Input",
+            "kind": "input",
+            "refersTo": "input",
+            "description": "Search and form fields. Label above, error below.",
+            "html": "<input class=\"ds-input\" placeholder=\"Search products\" />",
+            "css": ".ds-input { background: #fff; color: #15181d; font: 400 14px Geist, system-ui, sans-serif; padding: 8px 12px; border: 1px solid #d3d9e1; border-radius: 8px; box-shadow: 0 1px 2px rgba(16,24,40,.04); outline: none; width: 220px; } .ds-input::placeholder { color: #667085; } .ds-input:focus { border-color: #2570b1; box-shadow: 0 0 0 3px rgba(37,112,177,.18); }"
+        },
+        {
+            "name": "Sidebar Nav Item",
+            "kind": "nav",
+            "refersTo": "button-ghost",
+            "description": "Sectioned sidebar navigation with icon, active pill, and count badge.",
+            "html": "<a class=\"ds-nav-item ds-nav-active\" href=\"#\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5 21 7v10l-9 4.5L3 17V7l9-4.5Z\"/><path d=\"M3 7l9 4.5L21 7M12 11.5V21.5\"/></svg>Inventory<span class=\"ds-nav-badge\">2 low</span></a>",
+            "css": ".ds-nav-item { display: flex; align-items: center; gap: 10px; font: 400 14px Geist, system-ui, sans-serif; color: #5d6878; padding: 8px 12px; border-radius: 8px; text-decoration: none; } .ds-nav-item:hover { background: #f6f8fb; color: #15181d; } .ds-nav-active { background: #e8f1fa; color: #2570b1; font-weight: 500; } .ds-nav-badge { margin-left: auto; background: #fdf3e3; color: #b45309; font: 500 11px 'Geist Mono', monospace; padding: 2px 6px; border-radius: 999px; }"
+        },
+        {
+            "name": "Category Chip",
+            "kind": "chip",
+            "refersTo": "chip",
+            "description": "Quiet tag for product categories in tables.",
+            "html": "<span class=\"ds-chip\">Electronics</span>",
+            "css": ".ds-chip { display: inline-flex; background: #fbfbfc; border: 1px solid #e3e6ec; color: #5d6878; font: 400 12px Geist, system-ui, sans-serif; padding: 2px 8px; border-radius: 6px; }"
+        },
+        {
+            "name": "Panel",
+            "kind": "card",
+            "refersTo": "button-ghost",
+            "description": "The standard white surface: hairline border, flat at rest.",
+            "html": "<div class=\"ds-panel\"><p class=\"ds-panel-title\">Total Products</p><p class=\"ds-panel-value\">8</p></div>",
+            "css": ".ds-panel { background: #fff; border: 1px solid #e3e6ec; border-radius: 16px; box-shadow: 0 1px 2px rgba(16,24,40,.04); padding: 20px 24px; } .ds-panel-title { font: 600 17px Geist, system-ui, sans-serif; color: #15181d; margin: 0; } .ds-panel-value { font: 600 26px 'Geist Mono', monospace; color: #15181d; margin: 4px 0 0; }"
+        },
+        {
+            "name": "Bulk Action Bar",
+            "kind": "custom",
+            "refersTo": "button-ghost",
+            "description": "Floating pill that appears when table rows are selected. The system's one authored entrance.",
+            "html": "<div class=\"ds-bulk-bar\"><span><b>2</b> selected</span><button>Clear all</button><button class=\"ds-bulk-edit\">Edit info</button><button class=\"ds-bulk-danger\">Archive</button></div>",
+            "css": ".ds-bulk-bar { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid #d3d9e1; border-radius: 999px; padding: 6px 6px 6px 16px; box-shadow: 0 12px 32px -12px rgba(16,24,40,.35); font: 400 14px Geist, system-ui, sans-serif; color: #15181d; animation: ds-pop 180ms cubic-bezier(.16,1,.3,1) both; } @keyframes ds-pop { from { opacity: 0; transform: scale(.97) translateY(4px); } to { opacity: 1; transform: none; } } .ds-bulk-bar button { font: inherit; background: none; border: 0; border-radius: 999px; padding: 6px 12px; cursor: pointer; color: #5d6878; } .ds-bulk-edit { border: 1px solid #d3d9e1 !important; color: #15181d !important; font-weight: 500 !important; } .ds-bulk-danger { background: #fdecec !important; color: #cf222e !important; font-weight: 500 !important; }"
+        }
+    ],
+    "narrative": {
+        "northStar": "The Daylight Ledger",
+        "overview": "A calm back-office ledger kept in daylight: white panels and hairline rules on a soft grey ground, one blue accent doing the talking, and dense tables that trust the operator to scan rather than admire. The system was rebuilt from a dark zinc dashboard into this light world (with a token-flipped dark mode) to match a bright shop counter where screens compete with sunlight and paper receipts. The personality is precise, quiet, and literate. Chrome recedes — sidebar, topbar, and panels stay neutral — so money, stock counts, and the primary action are the loudest things on any screen. Numbers are set in mono and aligned; words are set in Geist and left alone.",
+        "keyCharacteristics": [
+            "Light-first, token-flipped dark mode (.dark on html, persisted in localStorage)",
+            "One accent blue; amber only for low stock, rose only for destructive/refunded",
+            "Hairline 1px borders instead of shadows for separation; soft wide shadow only on the shell and floating bulk bar",
+            "Geist for UI text, Geist Mono exclusively for numbers/IDs",
+            "Reduced motion by default: one authored pop (bulk bar), everything else static"
+        ],
+        "rules": [
+            {
+                "name": "The One Voice Rule",
+                "body": "Ledger Blue carries every action and exactly nothing decorative. If a screen needs a second loud color, the layout is wrong, not the palette.",
+                "section": "colors"
+            },
+            {
+                "name": "The ≥4.5 Rule",
+                "body": "Body, placeholder, and link text pass 4.5:1 in both themes. Faint was darkened from the first pass (#8b95a5 → #667085 light) to keep this true.",
+                "section": "colors"
+            },
+            {
+                "name": "The Mono Means Measured Rule",
+                "body": "Geist Mono appears only where a number or code must align. If text can be read, it is set in Geist.",
+                "section": "typography"
+            },
+            {
+                "name": "The Flat-By-Default Rule",
+                "body": "Panels never gain shadows to feel important. Elevation answers \"what floats?\" (almost nothing), never \"what matters?\"",
+                "section": "elevation"
+            }
+        ],
+        "dos": [
+            "Do keep Ledger Blue for actions, active states, and links only — one voice per screen.",
+            "Do set every number, price, and invoice code in Geist Mono, right-aligned in tables.",
+            "Do keep ≥4.5:1 contrast for body, placeholder, and link text in both themes; check Faint and Accent first.",
+            "Do respect prefers-reduced-motion: the only entrance is the bulk-bar pop; rows and tiles appear statically.",
+            "Do put the primary action top-right on every screen and keep its position stable."
+        ],
+        "donts": [
+            "Don't add purple/blue gradients, neon glows, gradient text, or oversaturated accents.",
+            "Don't use Inter, serif faces, or emoji/unicode glyphs as icons; icons are inline stroke SVGs at one weight.",
+            "Don't nest cards, box metrics in equal hero-card grids, or use a one-sided border bar as decoration.",
+            "Don't use mono for prose or technical cosplay; mono means measured.",
+            "Don't ship pure black (#000); the darkest surface is the dark-mode ground/panel pair.",
+            "Don't hide disabled states behind opacity of a colored fill — disabled must read as disabled at a glance."
+        ]
+    }
+}

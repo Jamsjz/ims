@@ -1,0 +1,1602 @@
+[
+ {
+  "name": "Action Camera Premium",
+  "category": "Electronics",
+  "cost_paisa": 376300,
+  "selling_paisa": 499199,
+  "stock": 37,
+  "image": "seed-001.png"
+ },
+ {
+  "name": "Storage Jar Set Eco",
+  "category": "Home & Kitchen",
+  "cost_paisa": 292000,
+  "selling_paisa": 450999,
+  "stock": 52,
+  "image": "seed-002.png"
+ },
+ {
+  "name": "Picnic Basket 500ml",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 185700,
+  "selling_paisa": 311199,
+  "stock": 8,
+  "image": "seed-003.png"
+ },
+ {
+  "name": "Winter Cap Premium",
+  "category": "Apparel",
+  "cost_paisa": 85400,
+  "selling_paisa": 138499,
+  "stock": 4,
+  "image": "seed-004.png"
+ },
+ {
+  "name": "Ceramic Dinner Set 500ml",
+  "category": "Home & Kitchen",
+  "cost_paisa": 259800,
+  "selling_paisa": 421899,
+  "stock": 20,
+  "image": "seed-005.png"
+ },
+ {
+  "name": "Grater 500ml",
+  "category": "Home & Kitchen",
+  "cost_paisa": 34500,
+  "selling_paisa": 62099,
+  "stock": 2,
+  "image": "seed-006.png"
+ },
+ {
+  "name": "Tape Measure Pro",
+  "category": "Tools & Hardware",
+  "cost_paisa": 11000,
+  "selling_paisa": 17699,
+  "stock": 66,
+  "image": "seed-007.png"
+ },
+ {
+  "name": "Screwdriver SetBlack",
+  "category": "Tools & Hardware",
+  "cost_paisa": 52100,
+  "selling_paisa": 88099,
+  "stock": 59,
+  "image": "seed-008.png"
+ },
+ {
+  "name": "Tool Box42cm",
+  "category": "Tools & Hardware",
+  "cost_paisa": 225900,
+  "selling_paisa": 340699,
+  "stock": 17,
+  "image": "seed-009.png"
+ },
+ {
+  "name": "Blender42cm",
+  "category": "Home & Kitchen",
+  "cost_paisa": 83400,
+  "selling_paisa": 130799,
+  "stock": 4,
+  "image": "seed-010.png"
+ },
+ {
+  "name": "Herbal Soap Set XL",
+  "category": "Grocery",
+  "cost_paisa": 7600,
+  "selling_paisa": 11299,
+  "stock": 45,
+  "image": "seed-011.png"
+ },
+ {
+  "name": "Storage Jar Set42cm",
+  "category": "Home & Kitchen",
+  "cost_paisa": 84300,
+  "selling_paisa": 142799,
+  "stock": 5,
+  "image": "seed-012.png"
+ },
+ {
+  "name": "Leather Wallet42cm",
+  "category": "Apparel",
+  "cost_paisa": 130400,
+  "selling_paisa": 230599,
+  "stock": 2,
+  "image": "seed-013.png"
+ },
+ {
+  "name": "ToasterBlack",
+  "category": "Home & Kitchen",
+  "cost_paisa": 313400,
+  "selling_paisa": 427599,
+  "stock": 19,
+  "image": "seed-014.png"
+ },
+ {
+  "name": "Ceramic Dinner SetWhite",
+  "category": "Home & Kitchen",
+  "cost_paisa": 281000,
+  "selling_paisa": 381899,
+  "stock": 3,
+  "image": "seed-015.png"
+ },
+ {
+  "name": "Solar Garden Lights Eco",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 131900,
+  "selling_paisa": 169399,
+  "stock": 2,
+  "image": "seed-016.png"
+ },
+ {
+  "name": "Camping Tent Pro",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 251800,
+  "selling_paisa": 342999,
+  "stock": 44,
+  "image": "seed-017.png"
+ },
+ {
+  "name": "Flower Pot SetWhite",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 192700,
+  "selling_paisa": 353199,
+  "stock": 58,
+  "image": "seed-018.png"
+ },
+ {
+  "name": "Smart WatchBlack",
+  "category": "Electronics",
+  "cost_paisa": 126200,
+  "selling_paisa": 234699,
+  "stock": 0,
+  "image": "seed-019.png"
+ },
+ {
+  "name": "Winter Cap Pro",
+  "category": "Apparel",
+  "cost_paisa": 126000,
+  "selling_paisa": 231299,
+  "stock": 22,
+  "image": "seed-020.png"
+ },
+ {
+  "name": "Pliers Set Premium",
+  "category": "Tools & Hardware",
+  "cost_paisa": 163100,
+  "selling_paisa": 214699,
+  "stock": 23,
+  "image": "seed-021.png"
+ },
+ {
+  "name": "Action Camera Lite",
+  "category": "Electronics",
+  "cost_paisa": 79100,
+  "selling_paisa": 125799,
+  "stock": 72,
+  "image": "seed-022.png"
+ },
+ {
+  "name": "Air Fryer 500ml",
+  "category": "Home & Kitchen",
+  "cost_paisa": 193900,
+  "selling_paisa": 360699,
+  "stock": 11,
+  "image": "seed-023.png"
+ },
+ {
+  "name": "Solar Garden LightsWhite",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 109500,
+  "selling_paisa": 144599,
+  "stock": 43,
+  "image": "seed-024.png"
+ },
+ {
+  "name": "Folding ChairWhite",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 97900,
+  "selling_paisa": 148499,
+  "stock": 39,
+  "image": "seed-025.png"
+ },
+ {
+  "name": "Kitchen ScaleWhite",
+  "category": "Home & Kitchen",
+  "cost_paisa": 219300,
+  "selling_paisa": 415299,
+  "stock": 1,
+  "image": "seed-026.png"
+ },
+ {
+  "name": "Cookware Set Mini",
+  "category": "Home & Kitchen",
+  "cost_paisa": 224800,
+  "selling_paisa": 399499,
+  "stock": 22,
+  "image": "seed-027.png"
+ },
+ {
+  "name": "Watering Can Premium",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 161900,
+  "selling_paisa": 291699,
+  "stock": 75,
+  "image": "seed-028.png"
+ },
+ {
+  "name": "Storage Jar Set Pro",
+  "category": "Home & Kitchen",
+  "cost_paisa": 224600,
+  "selling_paisa": 390199,
+  "stock": 48,
+  "image": "seed-029.png"
+ },
+ {
+  "name": "Chocolate Bar Bundle Eco",
+  "category": "Grocery",
+  "cost_paisa": 12500,
+  "selling_paisa": 21499,
+  "stock": 25,
+  "image": "seed-030.png"
+ },
+ {
+  "name": "WiFi RouterBlack",
+  "category": "Electronics",
+  "cost_paisa": 273700,
+  "selling_paisa": 482199,
+  "stock": 15,
+  "image": "seed-031.png"
+ },
+ {
+  "name": "Tape MeasureWhite",
+  "category": "Tools & Hardware",
+  "cost_paisa": 196200,
+  "selling_paisa": 254899,
+  "stock": 79,
+  "image": "seed-032.png"
+ },
+ {
+  "name": "Cotton T-Shirt42cm",
+  "category": "Apparel",
+  "cost_paisa": 164500,
+  "selling_paisa": 212099,
+  "stock": 0,
+  "image": "seed-033.png"
+ },
+ {
+  "name": "Wireless Earbuds Large",
+  "category": "Electronics",
+  "cost_paisa": 130400,
+  "selling_paisa": 239499,
+  "stock": 51,
+  "image": "seed-034.png"
+ },
+ {
+  "name": "Flower Pot Set 500ml",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 144100,
+  "selling_paisa": 263199,
+  "stock": 3,
+  "image": "seed-035.png"
+ },
+ {
+  "name": "Picnic Basket42cm",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 154400,
+  "selling_paisa": 229599,
+  "stock": 59,
+  "image": "seed-036.png"
+ },
+ {
+  "name": "USB-C Hub Premium",
+  "category": "Electronics",
+  "cost_paisa": 57000,
+  "selling_paisa": 101299,
+  "stock": 0,
+  "image": "seed-037.png"
+ },
+ {
+  "name": "Sunglasses Eco",
+  "category": "Apparel",
+  "cost_paisa": 123300,
+  "selling_paisa": 177699,
+  "stock": 60,
+  "image": "seed-038.png"
+ },
+ {
+  "name": "Portable SSD XL",
+  "category": "Electronics",
+  "cost_paisa": 368600,
+  "selling_paisa": 569799,
+  "stock": 12,
+  "image": "seed-039.png"
+ },
+ {
+  "name": "Coffee Mug Set42cm",
+  "category": "Home & Kitchen",
+  "cost_paisa": 148500,
+  "selling_paisa": 261899,
+  "stock": 3,
+  "image": "seed-040.png"
+ },
+ {
+  "name": "Electric Kettle Premium",
+  "category": "Home & Kitchen",
+  "cost_paisa": 161500,
+  "selling_paisa": 302699,
+  "stock": 34,
+  "image": "seed-041.png"
+ },
+ {
+  "name": "Winter CapWhite",
+  "category": "Apparel",
+  "cost_paisa": 37000,
+  "selling_paisa": 49399,
+  "stock": 5,
+  "image": "seed-042.png"
+ },
+ {
+  "name": "Smartphone Stand Mini",
+  "category": "Electronics",
+  "cost_paisa": 301100,
+  "selling_paisa": 465999,
+  "stock": 4,
+  "image": "seed-043.png"
+ },
+ {
+  "name": "Cookware Set 500ml",
+  "category": "Home & Kitchen",
+  "cost_paisa": 118500,
+  "selling_paisa": 165699,
+  "stock": 38,
+  "image": "seed-044.png"
+ },
+ {
+  "name": "Hammer",
+  "category": "Tools & Hardware",
+  "cost_paisa": 559100,
+  "selling_paisa": 751999,
+  "stock": 0,
+  "image": "seed-045.png"
+ },
+ {
+  "name": "Denim Jacket 1L",
+  "category": "Apparel",
+  "cost_paisa": 111800,
+  "selling_paisa": 182999,
+  "stock": 2,
+  "image": "seed-046.png"
+ },
+ {
+  "name": "Rice Cooker Eco",
+  "category": "Home & Kitchen",
+  "cost_paisa": 344100,
+  "selling_paisa": 455299,
+  "stock": 26,
+  "image": "seed-047.png"
+ },
+ {
+  "name": "GraterWhite",
+  "category": "Home & Kitchen",
+  "cost_paisa": 174200,
+  "selling_paisa": 227799,
+  "stock": 5,
+  "image": "seed-048.png"
+ },
+ {
+  "name": "Portable SSD 500ml",
+  "category": "Electronics",
+  "cost_paisa": 179000,
+  "selling_paisa": 286499,
+  "stock": 78,
+  "image": "seed-049.png"
+ },
+ {
+  "name": "Cutting BoardWhite",
+  "category": "Home & Kitchen",
+  "cost_paisa": 200000,
+  "selling_paisa": 331999,
+  "stock": 62,
+  "image": "seed-050.png"
+ },
+ {
+  "name": "Sports Shorts",
+  "category": "Apparel",
+  "cost_paisa": 175800,
+  "selling_paisa": 259499,
+  "stock": 33,
+  "image": "seed-051.png"
+ },
+ {
+  "name": "Outdoor Lantern 500ml",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 59800,
+  "selling_paisa": 83599,
+  "stock": 4,
+  "image": "seed-052.png"
+ },
+ {
+  "name": "LED Strip Lights Lite",
+  "category": "Electronics",
+  "cost_paisa": 31700,
+  "selling_paisa": 49599,
+  "stock": 18,
+  "image": "seed-053.png"
+ },
+ {
+  "name": "Electric Kettle 1L",
+  "category": "Home & Kitchen",
+  "cost_paisa": 228000,
+  "selling_paisa": 346099,
+  "stock": 78,
+  "image": "seed-054.png"
+ },
+ {
+  "name": "Tool Box 500ml",
+  "category": "Tools & Hardware",
+  "cost_paisa": 215600,
+  "selling_paisa": 293399,
+  "stock": 0,
+  "image": "seed-055.png"
+ },
+ {
+  "name": "Cutting Board Premium",
+  "category": "Home & Kitchen",
+  "cost_paisa": 135800,
+  "selling_paisa": 223699,
+  "stock": 57,
+  "image": "seed-056.png"
+ },
+ {
+  "name": "Running ShoesWhite",
+  "category": "Apparel",
+  "cost_paisa": 150300,
+  "selling_paisa": 273499,
+  "stock": 42,
+  "image": "seed-057.png"
+ },
+ {
+  "name": "Sunglasses 1L",
+  "category": "Apparel",
+  "cost_paisa": 158800,
+  "selling_paisa": 296499,
+  "stock": 77,
+  "image": "seed-058.png"
+ },
+ {
+  "name": "E-Reader Pro",
+  "category": "Electronics",
+  "cost_paisa": 303400,
+  "selling_paisa": 483999,
+  "stock": 12,
+  "image": "seed-059.png"
+ },
+ {
+  "name": "Camping Tent 500ml",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 57300,
+  "selling_paisa": 79099,
+  "stock": 52,
+  "image": "seed-060.png"
+ },
+ {
+  "name": "Backpack Lite",
+  "category": "Apparel",
+  "cost_paisa": 12600,
+  "selling_paisa": 18599,
+  "stock": 40,
+  "image": "seed-061.png"
+ },
+ {
+  "name": "Work GlovesWhite",
+  "category": "Tools & Hardware",
+  "cost_paisa": 458100,
+  "selling_paisa": 675499,
+  "stock": 2,
+  "image": "seed-062.png"
+ },
+ {
+  "name": "Chocolate Bar Bundle Pro",
+  "category": "Grocery",
+  "cost_paisa": 24400,
+  "selling_paisa": 39499,
+  "stock": 22,
+  "image": "seed-063.png"
+ },
+ {
+  "name": "Green Tea Pack 1L",
+  "category": "Grocery",
+  "cost_paisa": 9600,
+  "selling_paisa": 15599,
+  "stock": 62,
+  "image": "seed-064.png"
+ },
+ {
+  "name": "Storage Jar SetBlack",
+  "category": "Home & Kitchen",
+  "cost_paisa": 202800,
+  "selling_paisa": 348399,
+  "stock": 42,
+  "image": "seed-065.png"
+ },
+ {
+  "name": "Wool Scarf42cm",
+  "category": "Apparel",
+  "cost_paisa": 115600,
+  "selling_paisa": 214999,
+  "stock": 9,
+  "image": "seed-066.png"
+ },
+ {
+  "name": "Picnic Basket Pro",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 184500,
+  "selling_paisa": 249399,
+  "stock": 4,
+  "image": "seed-067.png"
+ },
+ {
+  "name": "Bluetooth Speaker Mini",
+  "category": "Electronics",
+  "cost_paisa": 368300,
+  "selling_paisa": 504499,
+  "stock": 18,
+  "image": "seed-068.png"
+ },
+ {
+  "name": "Smart Watch Lite",
+  "category": "Electronics",
+  "cost_paisa": 76900,
+  "selling_paisa": 116699,
+  "stock": 22,
+  "image": "seed-069.png"
+ },
+ {
+  "name": "Adjustable Wrench 500ml",
+  "category": "Tools & Hardware",
+  "cost_paisa": 543300,
+  "selling_paisa": 709599,
+  "stock": 76,
+  "image": "seed-070.png"
+ },
+ {
+  "name": "Oatmeal Pack",
+  "category": "Grocery",
+  "cost_paisa": 18500,
+  "selling_paisa": 26699,
+  "stock": 4,
+  "image": "seed-071.png"
+ },
+ {
+  "name": "Herbal Soap Set Premium",
+  "category": "Grocery",
+  "cost_paisa": 3600,
+  "selling_paisa": 5299,
+  "stock": 22,
+  "image": "seed-072.png"
+ },
+ {
+  "name": "Sunglasses Large",
+  "category": "Apparel",
+  "cost_paisa": 11300,
+  "selling_paisa": 19999,
+  "stock": 45,
+  "image": "seed-073.png"
+ },
+ {
+  "name": "Power BankWhite",
+  "category": "Electronics",
+  "cost_paisa": 351200,
+  "selling_paisa": 539799,
+  "stock": 26,
+  "image": "seed-074.png"
+ },
+ {
+  "name": "Level ToolBlack",
+  "category": "Tools & Hardware",
+  "cost_paisa": 34000,
+  "selling_paisa": 53299,
+  "stock": 3,
+  "image": "seed-075.png"
+ },
+ {
+  "name": "Backpack Mini",
+  "category": "Apparel",
+  "cost_paisa": 170800,
+  "selling_paisa": 259999,
+  "stock": 2,
+  "image": "seed-076.png"
+ },
+ {
+  "name": "Garden Hose 1L",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 266800,
+  "selling_paisa": 369399,
+  "stock": 69,
+  "image": "seed-077.png"
+ },
+ {
+  "name": "Cordless Drill XL",
+  "category": "Tools & Hardware",
+  "cost_paisa": 385700,
+  "selling_paisa": 548399,
+  "stock": 67,
+  "image": "seed-078.png"
+ },
+ {
+  "name": "Grater42cm",
+  "category": "Home & Kitchen",
+  "cost_paisa": 209700,
+  "selling_paisa": 354199,
+  "stock": 68,
+  "image": "seed-079.png"
+ },
+ {
+  "name": "Denim Jacket",
+  "category": "Apparel",
+  "cost_paisa": 37800,
+  "selling_paisa": 52999,
+  "stock": 4,
+  "image": "seed-080.png"
+ },
+ {
+  "name": "Power Bank 1L",
+  "category": "Electronics",
+  "cost_paisa": 108400,
+  "selling_paisa": 152099,
+  "stock": 3,
+  "image": "seed-081.png"
+ },
+ {
+  "name": "Mechanical Keyboard Lite",
+  "category": "Electronics",
+  "cost_paisa": 184200,
+  "selling_paisa": 260699,
+  "stock": 3,
+  "image": "seed-082.png"
+ },
+ {
+  "name": "Picnic Basket XL",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 115300,
+  "selling_paisa": 159899,
+  "stock": 3,
+  "image": "seed-083.png"
+ },
+ {
+  "name": "Chocolate Bar Bundle Premium",
+  "category": "Grocery",
+  "cost_paisa": 4300,
+  "selling_paisa": 7199,
+  "stock": 55,
+  "image": "seed-084.png"
+ },
+ {
+  "name": "Level Tool 500ml",
+  "category": "Tools & Hardware",
+  "cost_paisa": 309900,
+  "selling_paisa": 507699,
+  "stock": 1,
+  "image": "seed-085.png"
+ },
+ {
+  "name": "Green Tea Pack 500ml",
+  "category": "Grocery",
+  "cost_paisa": 13300,
+  "selling_paisa": 24699,
+  "stock": 50,
+  "image": "seed-086.png"
+ },
+ {
+  "name": "Backpack42cm",
+  "category": "Apparel",
+  "cost_paisa": 26500,
+  "selling_paisa": 42599,
+  "stock": 61,
+  "image": "seed-087.png"
+ },
+ {
+  "name": "Hammock Pro",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 219200,
+  "selling_paisa": 350199,
+  "stock": 1,
+  "image": "seed-088.png"
+ },
+ {
+  "name": "Ceramic Dinner SetBlack",
+  "category": "Home & Kitchen",
+  "cost_paisa": 141200,
+  "selling_paisa": 219299,
+  "stock": 44,
+  "image": "seed-089.png"
+ },
+ {
+  "name": "Organic Rice 5kg 500ml",
+  "category": "Grocery",
+  "cost_paisa": 11900,
+  "selling_paisa": 18199,
+  "stock": 4,
+  "image": "seed-090.png"
+ },
+ {
+  "name": "Utility Knife 500ml",
+  "category": "Tools & Hardware",
+  "cost_paisa": 111100,
+  "selling_paisa": 183499,
+  "stock": 42,
+  "image": "seed-091.png"
+ },
+ {
+  "name": "Oatmeal Pack Large",
+  "category": "Grocery",
+  "cost_paisa": 23800,
+  "selling_paisa": 33099,
+  "stock": 70,
+  "image": "seed-092.png"
+ },
+ {
+  "name": "Level Tool",
+  "category": "Tools & Hardware",
+  "cost_paisa": 134500,
+  "selling_paisa": 228299,
+  "stock": 3,
+  "image": "seed-093.png"
+ },
+ {
+  "name": "Wool Scarf Premium",
+  "category": "Apparel",
+  "cost_paisa": 169900,
+  "selling_paisa": 229799,
+  "stock": 77,
+  "image": "seed-094.png"
+ },
+ {
+  "name": "Green Tea Pack Pro",
+  "category": "Grocery",
+  "cost_paisa": 25400,
+  "selling_paisa": 42899,
+  "stock": 63,
+  "image": "seed-095.png"
+ },
+ {
+  "name": "Storage Jar Set Premium",
+  "category": "Home & Kitchen",
+  "cost_paisa": 257800,
+  "selling_paisa": 414899,
+  "stock": 59,
+  "image": "seed-096.png"
+ },
+ {
+  "name": "Tool Box XL",
+  "category": "Tools & Hardware",
+  "cost_paisa": 169200,
+  "selling_paisa": 320299,
+  "stock": 3,
+  "image": "seed-097.png"
+ },
+ {
+  "name": "Wireless MouseBlack",
+  "category": "Electronics",
+  "cost_paisa": 308200,
+  "selling_paisa": 550199,
+  "stock": 1,
+  "image": "seed-098.png"
+ },
+ {
+  "name": "Blender Mini",
+  "category": "Home & Kitchen",
+  "cost_paisa": 36400,
+  "selling_paisa": 55999,
+  "stock": 4,
+  "image": "seed-099.png"
+ },
+ {
+  "name": "Wireless Mouse42cm",
+  "category": "Electronics",
+  "cost_paisa": 26400,
+  "selling_paisa": 43599,
+  "stock": 3,
+  "image": "seed-100.png"
+ },
+ {
+  "name": "Electric Kettle XL",
+  "category": "Home & Kitchen",
+  "cost_paisa": 247600,
+  "selling_paisa": 457599,
+  "stock": 0,
+  "image": "seed-101.png"
+ },
+ {
+  "name": "Rain Jacket Premium",
+  "category": "Apparel",
+  "cost_paisa": 158100,
+  "selling_paisa": 222899,
+  "stock": 3,
+  "image": "seed-102.png"
+ },
+ {
+  "name": "Picnic Basket Mini",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 221100,
+  "selling_paisa": 354999,
+  "stock": 0,
+  "image": "seed-103.png"
+ },
+ {
+  "name": "Folding Chair XL",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 142800,
+  "selling_paisa": 201099,
+  "stock": 0,
+  "image": "seed-104.png"
+ },
+ {
+  "name": "Action Camera Pro",
+  "category": "Electronics",
+  "cost_paisa": 93500,
+  "selling_paisa": 136599,
+  "stock": 11,
+  "image": "seed-105.png"
+ },
+ {
+  "name": "Utility Knife42cm",
+  "category": "Tools & Hardware",
+  "cost_paisa": 474000,
+  "selling_paisa": 785099,
+  "stock": 1,
+  "image": "seed-106.png"
+ },
+ {
+  "name": "Utility KnifeWhite",
+  "category": "Tools & Hardware",
+  "cost_paisa": 467600,
+  "selling_paisa": 748599,
+  "stock": 5,
+  "image": "seed-107.png"
+ },
+ {
+  "name": "Watering Can Lite",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 195800,
+  "selling_paisa": 316299,
+  "stock": 53,
+  "image": "seed-108.png"
+ },
+ {
+  "name": "Instant Noodles Pack Eco",
+  "category": "Grocery",
+  "cost_paisa": 2400,
+  "selling_paisa": 3999,
+  "stock": 2,
+  "image": "seed-109.png"
+ },
+ {
+  "name": "Cold-Pressed Oil Mini",
+  "category": "Grocery",
+  "cost_paisa": 25900,
+  "selling_paisa": 41999,
+  "stock": 5,
+  "image": "seed-110.png"
+ },
+ {
+  "name": "Kitchen Scale Premium",
+  "category": "Home & Kitchen",
+  "cost_paisa": 255900,
+  "selling_paisa": 378599,
+  "stock": 5,
+  "image": "seed-111.png"
+ },
+ {
+  "name": "Steel Flask 1L",
+  "category": "Home & Kitchen",
+  "cost_paisa": 265400,
+  "selling_paisa": 353099,
+  "stock": 25,
+  "image": "seed-112.png"
+ },
+ {
+  "name": "Pliers SetBlack",
+  "category": "Tools & Hardware",
+  "cost_paisa": 201300,
+  "selling_paisa": 317499,
+  "stock": 44,
+  "image": "seed-113.png"
+ },
+ {
+  "name": "WiFi Router Mini",
+  "category": "Electronics",
+  "cost_paisa": 283500,
+  "selling_paisa": 371599,
+  "stock": 3,
+  "image": "seed-114.png"
+ },
+ {
+  "name": "E-Reader 1L",
+  "category": "Electronics",
+  "cost_paisa": 149100,
+  "selling_paisa": 209299,
+  "stock": 60,
+  "image": "seed-115.png"
+ },
+ {
+  "name": "Portable SSD Eco",
+  "category": "Electronics",
+  "cost_paisa": 174600,
+  "selling_paisa": 264499,
+  "stock": 79,
+  "image": "seed-116.png"
+ },
+ {
+  "name": "Adjustable Wrench Pro",
+  "category": "Tools & Hardware",
+  "cost_paisa": 385300,
+  "selling_paisa": 558999,
+  "stock": 29,
+  "image": "seed-117.png"
+ },
+ {
+  "name": "Grater",
+  "category": "Home & Kitchen",
+  "cost_paisa": 281900,
+  "selling_paisa": 439999,
+  "stock": 77,
+  "image": "seed-118.png"
+ },
+ {
+  "name": "Wireless Earbuds Mini",
+  "category": "Electronics",
+  "cost_paisa": 176900,
+  "selling_paisa": 250799,
+  "stock": 3,
+  "image": "seed-119.png"
+ },
+ {
+  "name": "Green Tea Pack",
+  "category": "Grocery",
+  "cost_paisa": 32800,
+  "selling_paisa": 46799,
+  "stock": 73,
+  "image": "seed-120.png"
+ },
+ {
+  "name": "Portable SSD 1L",
+  "category": "Electronics",
+  "cost_paisa": 312700,
+  "selling_paisa": 519299,
+  "stock": 15,
+  "image": "seed-121.png"
+ },
+ {
+  "name": "Pruning Shears Eco",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 187400,
+  "selling_paisa": 288199,
+  "stock": 2,
+  "image": "seed-122.png"
+ },
+ {
+  "name": "Steel Flask42cm",
+  "category": "Home & Kitchen",
+  "cost_paisa": 304800,
+  "selling_paisa": 409699,
+  "stock": 37,
+  "image": "seed-123.png"
+ },
+ {
+  "name": "Organic Rice 5kg",
+  "category": "Grocery",
+  "cost_paisa": 17900,
+  "selling_paisa": 23199,
+  "stock": 56,
+  "image": "seed-124.png"
+ },
+ {
+  "name": "Honey Jar 1L",
+  "category": "Grocery",
+  "cost_paisa": 26000,
+  "selling_paisa": 36099,
+  "stock": 73,
+  "image": "seed-125.png"
+ },
+ {
+  "name": "Sunglasses 500ml",
+  "category": "Apparel",
+  "cost_paisa": 24500,
+  "selling_paisa": 31799,
+  "stock": 51,
+  "image": "seed-126.png"
+ },
+ {
+  "name": "Spice Gift Box XL",
+  "category": "Grocery",
+  "cost_paisa": 23500,
+  "selling_paisa": 37399,
+  "stock": 2,
+  "image": "seed-127.png"
+ },
+ {
+  "name": "Level Tool Pro",
+  "category": "Tools & Hardware",
+  "cost_paisa": 328400,
+  "selling_paisa": 619099,
+  "stock": 66,
+  "image": "seed-128.png"
+ },
+ {
+  "name": "Wireless EarbudsWhite",
+  "category": "Electronics",
+  "cost_paisa": 189100,
+  "selling_paisa": 281099,
+  "stock": 0,
+  "image": "seed-129.png"
+ },
+ {
+  "name": "Solar Garden Lights42cm",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 124500,
+  "selling_paisa": 171799,
+  "stock": 0,
+  "image": "seed-130.png"
+ },
+ {
+  "name": "Smart Watch42cm",
+  "category": "Electronics",
+  "cost_paisa": 104600,
+  "selling_paisa": 137599,
+  "stock": 27,
+  "image": "seed-131.png"
+ },
+ {
+  "name": "Tape MeasureBlack",
+  "category": "Tools & Hardware",
+  "cost_paisa": 137000,
+  "selling_paisa": 188799,
+  "stock": 78,
+  "image": "seed-132.png"
+ },
+ {
+  "name": "Power Bank Pro",
+  "category": "Electronics",
+  "cost_paisa": 213500,
+  "selling_paisa": 338999,
+  "stock": 77,
+  "image": "seed-133.png"
+ },
+ {
+  "name": "Grater Eco",
+  "category": "Home & Kitchen",
+  "cost_paisa": 249600,
+  "selling_paisa": 341099,
+  "stock": 60,
+  "image": "seed-134.png"
+ },
+ {
+  "name": "Spice Gift BoxWhite",
+  "category": "Grocery",
+  "cost_paisa": 9600,
+  "selling_paisa": 13699,
+  "stock": 0,
+  "image": "seed-135.png"
+ },
+ {
+  "name": "Watering Can XL",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 137700,
+  "selling_paisa": 181799,
+  "stock": 1,
+  "image": "seed-136.png"
+ },
+ {
+  "name": "Utility Knife",
+  "category": "Tools & Hardware",
+  "cost_paisa": 253200,
+  "selling_paisa": 460599,
+  "stock": 2,
+  "image": "seed-137.png"
+ },
+ {
+  "name": "WiFi Router Premium",
+  "category": "Electronics",
+  "cost_paisa": 120600,
+  "selling_paisa": 174499,
+  "stock": 27,
+  "image": "seed-138.png"
+ },
+ {
+  "name": "Pliers Set 500ml",
+  "category": "Tools & Hardware",
+  "cost_paisa": 478500,
+  "selling_paisa": 667699,
+  "stock": 12,
+  "image": "seed-139.png"
+ },
+ {
+  "name": "Grater Premium",
+  "category": "Home & Kitchen",
+  "cost_paisa": 241800,
+  "selling_paisa": 315499,
+  "stock": 38,
+  "image": "seed-140.png"
+ },
+ {
+  "name": "E-Reader XL",
+  "category": "Electronics",
+  "cost_paisa": 190000,
+  "selling_paisa": 338699,
+  "stock": 44,
+  "image": "seed-141.png"
+ },
+ {
+  "name": "Winter Cap XL",
+  "category": "Apparel",
+  "cost_paisa": 21700,
+  "selling_paisa": 39999,
+  "stock": 0,
+  "image": "seed-142.png"
+ },
+ {
+  "name": "Green Tea Pack42cm",
+  "category": "Grocery",
+  "cost_paisa": 18000,
+  "selling_paisa": 27199,
+  "stock": 5,
+  "image": "seed-143.png"
+ },
+ {
+  "name": "Rain JacketWhite",
+  "category": "Apparel",
+  "cost_paisa": 147700,
+  "selling_paisa": 242699,
+  "stock": 3,
+  "image": "seed-144.png"
+ },
+ {
+  "name": "HammockWhite",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 185700,
+  "selling_paisa": 301999,
+  "stock": 7,
+  "image": "seed-145.png"
+ },
+ {
+  "name": "Garden HoseBlack",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 85400,
+  "selling_paisa": 124699,
+  "stock": 23,
+  "image": "seed-146.png"
+ },
+ {
+  "name": "Winter Cap Eco",
+  "category": "Apparel",
+  "cost_paisa": 90600,
+  "selling_paisa": 122399,
+  "stock": 5,
+  "image": "seed-147.png"
+ },
+ {
+  "name": "WiFi Router Pro",
+  "category": "Electronics",
+  "cost_paisa": 64000,
+  "selling_paisa": 92899,
+  "stock": 7,
+  "image": "seed-148.png"
+ },
+ {
+  "name": "Work Gloves42cm",
+  "category": "Tools & Hardware",
+  "cost_paisa": 297500,
+  "selling_paisa": 509999,
+  "stock": 55,
+  "image": "seed-149.png"
+ },
+ {
+  "name": "Adjustable Wrench",
+  "category": "Tools & Hardware",
+  "cost_paisa": 683500,
+  "selling_paisa": 879799,
+  "stock": 75,
+  "image": "seed-150.png"
+ },
+ {
+  "name": "Toaster Eco",
+  "category": "Home & Kitchen",
+  "cost_paisa": 159100,
+  "selling_paisa": 275799,
+  "stock": 9,
+  "image": "seed-151.png"
+ },
+ {
+  "name": "Smart Watch Eco",
+  "category": "Electronics",
+  "cost_paisa": 76600,
+  "selling_paisa": 142999,
+  "stock": 19,
+  "image": "seed-152.png"
+ },
+ {
+  "name": "Webcam Pro",
+  "category": "Electronics",
+  "cost_paisa": 170800,
+  "selling_paisa": 290099,
+  "stock": 3,
+  "image": "seed-153.png"
+ },
+ {
+  "name": "Ceramic Dinner Set Pro",
+  "category": "Home & Kitchen",
+  "cost_paisa": 170200,
+  "selling_paisa": 323199,
+  "stock": 4,
+  "image": "seed-154.png"
+ },
+ {
+  "name": "Oatmeal Pack Pro",
+  "category": "Grocery",
+  "cost_paisa": 19300,
+  "selling_paisa": 25199,
+  "stock": 34,
+  "image": "seed-155.png"
+ },
+ {
+  "name": "Denim Jacket Eco",
+  "category": "Apparel",
+  "cost_paisa": 82600,
+  "selling_paisa": 138799,
+  "stock": 4,
+  "image": "seed-156.png"
+ },
+ {
+  "name": "LED Strip Lights Eco",
+  "category": "Electronics",
+  "cost_paisa": 199800,
+  "selling_paisa": 297999,
+  "stock": 0,
+  "image": "seed-157.png"
+ },
+ {
+  "name": "Tape Measure 500ml",
+  "category": "Tools & Hardware",
+  "cost_paisa": 313200,
+  "selling_paisa": 499299,
+  "stock": 3,
+  "image": "seed-158.png"
+ },
+ {
+  "name": "Outdoor Lantern Pro",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 136600,
+  "selling_paisa": 187399,
+  "stock": 15,
+  "image": "seed-159.png"
+ },
+ {
+  "name": "Wool Scarf Large",
+  "category": "Apparel",
+  "cost_paisa": 39600,
+  "selling_paisa": 59199,
+  "stock": 4,
+  "image": "seed-160.png"
+ },
+ {
+  "name": "Garden Hose 500ml",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 46300,
+  "selling_paisa": 66699,
+  "stock": 77,
+  "image": "seed-161.png"
+ },
+ {
+  "name": "Wireless Earbuds42cm",
+  "category": "Electronics",
+  "cost_paisa": 113400,
+  "selling_paisa": 148499,
+  "stock": 1,
+  "image": "seed-162.png"
+ },
+ {
+  "name": "Air Fryer Mini",
+  "category": "Home & Kitchen",
+  "cost_paisa": 195000,
+  "selling_paisa": 304299,
+  "stock": 0,
+  "image": "seed-163.png"
+ },
+ {
+  "name": "Grater Large",
+  "category": "Home & Kitchen",
+  "cost_paisa": 193600,
+  "selling_paisa": 367499,
+  "stock": 23,
+  "image": "seed-164.png"
+ },
+ {
+  "name": "Smartphone Stand42cm",
+  "category": "Electronics",
+  "cost_paisa": 147800,
+  "selling_paisa": 275499,
+  "stock": 0,
+  "image": "seed-165.png"
+ },
+ {
+  "name": "Organic Rice 5kg Lite",
+  "category": "Grocery",
+  "cost_paisa": 6100,
+  "selling_paisa": 8999,
+  "stock": 52,
+  "image": "seed-166.png"
+ },
+ {
+  "name": "USB-C Hub Large",
+  "category": "Electronics",
+  "cost_paisa": 208800,
+  "selling_paisa": 317799,
+  "stock": 33,
+  "image": "seed-167.png"
+ },
+ {
+  "name": "Leather WalletBlack",
+  "category": "Apparel",
+  "cost_paisa": 108600,
+  "selling_paisa": 197599,
+  "stock": 2,
+  "image": "seed-168.png"
+ },
+ {
+  "name": "Tape Measure Eco",
+  "category": "Tools & Hardware",
+  "cost_paisa": 194800,
+  "selling_paisa": 250499,
+  "stock": 65,
+  "image": "seed-169.png"
+ },
+ {
+  "name": "Sports Shorts Large",
+  "category": "Apparel",
+  "cost_paisa": 67000,
+  "selling_paisa": 111999,
+  "stock": 2,
+  "image": "seed-170.png"
+ },
+ {
+  "name": "Wool Scarf",
+  "category": "Apparel",
+  "cost_paisa": 177600,
+  "selling_paisa": 267099,
+  "stock": 51,
+  "image": "seed-171.png"
+ },
+ {
+  "name": "Solar Garden Lights 500ml",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 190000,
+  "selling_paisa": 317899,
+  "stock": 38,
+  "image": "seed-172.png"
+ },
+ {
+  "name": "Electric Kettle42cm",
+  "category": "Home & Kitchen",
+  "cost_paisa": 193400,
+  "selling_paisa": 345599,
+  "stock": 1,
+  "image": "seed-173.png"
+ },
+ {
+  "name": "Webcam Eco",
+  "category": "Electronics",
+  "cost_paisa": 312200,
+  "selling_paisa": 535499,
+  "stock": 58,
+  "image": "seed-174.png"
+ },
+ {
+  "name": "Power Bank",
+  "category": "Electronics",
+  "cost_paisa": 303900,
+  "selling_paisa": 405799,
+  "stock": 53,
+  "image": "seed-175.png"
+ },
+ {
+  "name": "Chocolate Bar Bundle 500ml",
+  "category": "Grocery",
+  "cost_paisa": 23600,
+  "selling_paisa": 42499,
+  "stock": 4,
+  "image": "seed-176.png"
+ },
+ {
+  "name": "Screwdriver Set Mini",
+  "category": "Tools & Hardware",
+  "cost_paisa": 104500,
+  "selling_paisa": 179499,
+  "stock": 26,
+  "image": "seed-177.png"
+ },
+ {
+  "name": "Running Shoes42cm",
+  "category": "Apparel",
+  "cost_paisa": 21400,
+  "selling_paisa": 30899,
+  "stock": 4,
+  "image": "seed-178.png"
+ },
+ {
+  "name": "Webcam 1L",
+  "category": "Electronics",
+  "cost_paisa": 76500,
+  "selling_paisa": 99499,
+  "stock": 0,
+  "image": "seed-179.png"
+ },
+ {
+  "name": "Toaster XL",
+  "category": "Home & Kitchen",
+  "cost_paisa": 228200,
+  "selling_paisa": 430199,
+  "stock": 53,
+  "image": "seed-180.png"
+ },
+ {
+  "name": "Bluetooth Speaker",
+  "category": "Electronics",
+  "cost_paisa": 74500,
+  "selling_paisa": 114099,
+  "stock": 4,
+  "image": "seed-181.png"
+ },
+ {
+  "name": "Grater Lite",
+  "category": "Home & Kitchen",
+  "cost_paisa": 201800,
+  "selling_paisa": 384499,
+  "stock": 79,
+  "image": "seed-182.png"
+ },
+ {
+  "name": "Spice Gift Box",
+  "category": "Grocery",
+  "cost_paisa": 6600,
+  "selling_paisa": 11899,
+  "stock": 1,
+  "image": "seed-183.png"
+ },
+ {
+  "name": "Wireless Earbuds Premium",
+  "category": "Electronics",
+  "cost_paisa": 264500,
+  "selling_paisa": 449199,
+  "stock": 64,
+  "image": "seed-184.png"
+ },
+ {
+  "name": "Screwdriver Set Eco",
+  "category": "Tools & Hardware",
+  "cost_paisa": 483700,
+  "selling_paisa": 630499,
+  "stock": 40,
+  "image": "seed-185.png"
+ },
+ {
+  "name": "Cutting Board 500ml",
+  "category": "Home & Kitchen",
+  "cost_paisa": 215700,
+  "selling_paisa": 301999,
+  "stock": 34,
+  "image": "seed-186.png"
+ },
+ {
+  "name": "Screwdriver Set42cm",
+  "category": "Tools & Hardware",
+  "cost_paisa": 337500,
+  "selling_paisa": 532599,
+  "stock": 61,
+  "image": "seed-187.png"
+ },
+ {
+  "name": "Solar Garden Lights XL",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 184900,
+  "selling_paisa": 339199,
+  "stock": 11,
+  "image": "seed-188.png"
+ },
+ {
+  "name": "Work Gloves Pro",
+  "category": "Tools & Hardware",
+  "cost_paisa": 398100,
+  "selling_paisa": 628599,
+  "stock": 17,
+  "image": "seed-189.png"
+ },
+ {
+  "name": "E-ReaderWhite",
+  "category": "Electronics",
+  "cost_paisa": 171200,
+  "selling_paisa": 300599,
+  "stock": 23,
+  "image": "seed-190.png"
+ },
+ {
+  "name": "Adjustable Wrench Lite",
+  "category": "Tools & Hardware",
+  "cost_paisa": 105300,
+  "selling_paisa": 136399,
+  "stock": 71,
+  "image": "seed-191.png"
+ },
+ {
+  "name": "Mechanical Keyboard",
+  "category": "Electronics",
+  "cost_paisa": 58800,
+  "selling_paisa": 101599,
+  "stock": 48,
+  "image": "seed-192.png"
+ },
+ {
+  "name": "Cordless Drill Premium",
+  "category": "Tools & Hardware",
+  "cost_paisa": 197300,
+  "selling_paisa": 259599,
+  "stock": 31,
+  "image": "seed-193.png"
+ },
+ {
+  "name": "Oatmeal Pack42cm",
+  "category": "Grocery",
+  "cost_paisa": 6500,
+  "selling_paisa": 10999,
+  "stock": 40,
+  "image": "seed-194.png"
+ },
+ {
+  "name": "Kitchen Scale 500ml",
+  "category": "Home & Kitchen",
+  "cost_paisa": 287200,
+  "selling_paisa": 456499,
+  "stock": 80,
+  "image": "seed-195.png"
+ },
+ {
+  "name": "Mechanical Keyboard Pro",
+  "category": "Electronics",
+  "cost_paisa": 74100,
+  "selling_paisa": 103799,
+  "stock": 0,
+  "image": "seed-196.png"
+ },
+ {
+  "name": "Step LadderWhite",
+  "category": "Tools & Hardware",
+  "cost_paisa": 355100,
+  "selling_paisa": 474199,
+  "stock": 9,
+  "image": "seed-197.png"
+ },
+ {
+  "name": "Smartphone StandWhite",
+  "category": "Electronics",
+  "cost_paisa": 310300,
+  "selling_paisa": 594499,
+  "stock": 44,
+  "image": "seed-198.png"
+ },
+ {
+  "name": "Pruning Shears",
+  "category": "Garden & Outdoor",
+  "cost_paisa": 99500,
+  "selling_paisa": 164599,
+  "stock": 31,
+  "image": "seed-199.png"
+ },
+ {
+  "name": "Hammer 500ml",
+  "category": "Tools & Hardware",
+  "cost_paisa": 94900,
+  "selling_paisa": 137999,
+  "stock": 3,
+  "image": "seed-200.png"
+ }
+]
