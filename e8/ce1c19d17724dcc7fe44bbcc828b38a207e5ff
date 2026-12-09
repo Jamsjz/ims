@@ -1,0 +1,93 @@
+.impeccable/config.json
+  s_4c82ef29565334::t_40548de6251070 1-9
+.impeccable/config.local.json
+  s_4c82ef29565334::t_d43f202d5085a2 1-5
+.impeccable/design.json
+  s_4c82ef29565334::t_453927fdd42779 1-244
+.impeccable/surfaces/resources-js-layouts-applayout-tsx.md
+  s_4c82ef29565334::t_dfa50424568f05 1-24
+.opencode/skills/impeccable/scripts/command-metadata.json
+  s_4c82ef29565334::t_1d52230e234ede 1-98
+.opencode/skills/impeccable/scripts/data/font-index-failures.json
+  s_4c82ef29565334::t_424a4926da422d 1-121
+.opencode/skills/impeccable/scripts/data/font-index.json
+  s_4c82ef29565334::t_5c22e045c657dd 1-27731
+.opencode/skills/impeccable/scripts/live-browser-dom.js
+  s_4c82ef29565334::t_abb23da9b8aaf6 1-350
+.opencode/skills/impeccable/scripts/live-browser-ignores.js
+  s_4c82ef29565334::t_d24b5260faa1e4 1-254
+.opencode/skills/impeccable/scripts/live-browser-session.js
+  s_4c82ef29565334::t_0796e3494e785c 1-220
+.opencode/skills/impeccable/scripts/live-browser.js
+  s_4c82ef29565334::t_7e7ff175bb57a6 1-15323
+.opencode/skills/impeccable/scripts/modern-screenshot.umd.js
+  s_4c82ef29565334::t_a1bd0a3261093e 1-1400
+PRODUCT.md
+  s_4c82ef29565334::t_a1af387ef82b36 1-55
+resources/css/app.css
+  s_4c82ef29565334::t_62491e19532572 1-246
+resources/js/components/Toasts.tsx
+  s_4c82ef29565334::t_fea9ce2a6e1cf9 1-152
+resources/js/components/ui.tsx
+  s_4c82ef29565334::t_602b2e83746a76 1-447
+resources/js/layouts/AppLayout.tsx
+  s_4c82ef29565334::t_a8cfe0f30c2491 1-355
+resources/js/pages/Auth/Login.tsx
+  s_4c82ef29565334::t_e557aa535dc5a4 1-54
+resources/js/pages/Auth/Setup.tsx
+  s_4c82ef29565334::t_96e69b3a510908 1-77
+resources/js/pages/Error.tsx
+  s_4c82ef29565334::t_f749924dfccc1d 1-24
+resources/js/pages/Settings/Index.tsx
+  s_4c82ef29565334::t_0f750a5e2ea913 1-434
+resources/js/pages/Tax/Form.tsx
+  s_4c82ef29565334::t_1ba9a3ce460112 1-556
+resources/js/pages/Tax/Index.tsx
+  s_4c82ef29565334::t_aa4a4ce5c32df5 1-278
+resources/views/app.html
+  s_4c82ef29565334::t_8d2fb0abbe4300 1-17
+src/actions/sales.rs
+  s_4c82ef29565334::t_2d3e5ed389f26a 1-206
+src/actions/tax.rs
+  s_4c82ef29565334::t_5f3bba5863e24f 1-103
+src/http/handlers/auth.rs
+  s_4c82ef29565334::t_486f70a24913b3 1-111
+src/http/handlers/categories.rs
+  s_4c82ef29565334::t_d47258c000d501 1-30
+src/http/handlers/finance.rs
+  s_4c82ef29565334::t_876f4d6e49f98d 1-125
+src/http/handlers/pos.rs
+  s_4c82ef29565334::t_81f26860e29074 1-177
+src/http/handlers/products.rs
+  s_4c82ef29565334::t_d4db433e914d2c 1-298
+src/http/handlers/settings.rs
+  s_4c82ef29565334::t_31a406156fc3f4 1-68
+src/http/handlers/tax_schemas.rs
+  s_4c82ef29565334::t_537173cf6a23c7 1-128
+src/http/middleware/handle_inertia_requests.rs
+  s_4c82ef29565334::t_9a3d2e2bfd7f1a 1-48
+src/routes/web.rs
+  s_4c82ef29565334::t_652c3f8784452c 1-52
+src/support/mod.rs
+  s_4c82ef29565334::t_0278a302651920 1-2
+src/support/toast.rs
+  s_4c82ef29565334::t_e8c2d59409bf72 1-12
+vite.config.ts
+  s_4c82ef29565334::t_6b66a31db37414 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e8ce1c19d17724dcc7fe44bbcc828b38a207e5ff",
+  "prompts": {},
+  "sessions": {
+    "s_4c82ef29565334": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253fa-3755-73c3-bbf2-c1f3d9ee8ecb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Jamsjz <gj984233@gmail.com>"
+    }
+  }
+}
